@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Breaking:** `ai-store-sqlite` moves to `rusqlite` 0.43, `rusqlite-isle` 0.7
+  and `libsqlite3-sys` 0.40 (from 0.37 / 0.4 / 0.35). `libsqlite3-sys` declares
+  `links = "sqlite3"`, so a host that also depends on `rusqlite` moves with it.
+- **The MSRV is 1.89**, up from 1.77. `rusqlite` 0.43 declares it.
+
 ### Deprecated
 
 ### Removed
@@ -18,6 +23,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 ### Security
+
+- The bundled SQLite goes from 3.50.2 to 3.54.1, past RUSTSEC-2026-0459
+  (CVE-2026-119375, fixed in 3.54.0) and the WAL-reset corruption bug (fixed in
+  3.51.3).
 
 ## [0.10.0] - 2026-07-05
 
