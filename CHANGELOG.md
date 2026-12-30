@@ -19,6 +19,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+## [0.11.1] - 2026-12-30
+
+### Fixed
+
+- **Each published crate now carries the README**, so crates.io shows one.
+
 ## [0.11.0] - 2026-12-19
 
 ### Changed
