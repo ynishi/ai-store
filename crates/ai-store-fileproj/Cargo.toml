@@ -1,5 +1,6 @@
 [package]
 name = "ai-store-fileproj"
+readme = "../../README.md"
 description = "File-writing ProjectionSink for the ai-store family (draft.md / label.md layout)"
 version.workspace = true
 edition.workspace = true

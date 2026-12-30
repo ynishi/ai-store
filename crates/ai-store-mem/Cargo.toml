@@ -1,5 +1,6 @@
 [package]
 name = "ai-store-mem"
+readme = "../../README.md"
 description = "In-memory EventBackend and CacheBackend for the ai-store family (test and lightweight use)"
 version.workspace = true
 edition.workspace = true

@@ -1,5 +1,6 @@
 [package]
 name = "ai-store-sync"
+readme = "../../README.md"
 description = "Blocking (sync) facade over ai-store-core::Store for synchronous consumers"
 version.workspace = true
 edition.workspace = true

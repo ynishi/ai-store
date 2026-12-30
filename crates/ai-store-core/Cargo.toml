@@ -1,5 +1,6 @@
 [package]
 name = "ai-store-core"
+readme = "../../README.md"
 description = "Facade, SPI traits, and core types for the ai-store family (append-only event store with diff-based history)"
 version.workspace = true
 edition.workspace = true

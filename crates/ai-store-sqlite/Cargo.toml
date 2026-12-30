@@ -1,5 +1,6 @@
 [package]
 name = "ai-store-sqlite"
+readme = "../../README.md"
 description = "SQLite EventBackend and CacheBackend for the ai-store family (rusqlite via rusqlite-isle)"
 version.workspace = true
 edition.workspace = true
